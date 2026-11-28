@@ -221,3 +221,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Vivado
+*.jou
+*.log
+*.str
+*.backup.*
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+*.xpr.bak
+
+# Simulation
+*.vcd
+*.wdb
+xsim.dir/
+work/
+*.vvp
+
+# Python
+__pycache__/
+*.npy
+traces/
+.venv/
